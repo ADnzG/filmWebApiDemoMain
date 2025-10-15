@@ -46,6 +46,17 @@ namespace WebApi.Controllers
 
             return Ok(filmListing);
         }
+        [HttpGet("{Genre}")]
+        public async Task<ActionResult<FilmListingDTO>> GetFilmListingByGenre(string Genre)
+        {
+            var filmListing = await _filmService.GetFilmsByGenreAsync(Genre);
+            if (filmListing == null)
+            {
+                return NotFound();
+            }
+
+            return Ok(filmListing);
+        }
 
         // PUT: api/FilmListings/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754

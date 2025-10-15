@@ -17,7 +17,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<FilmContext>(options =>
     options.UseSqlServer(
-        "Server=(localdb)\\LocalFilmApi;Database=FilmDb;Integrated Security=SSPI;TrustServerCertificate=True;Trusted_Connection=True;"
+        "Server=.;Database=FilmDb;Integrated Security=SSPI;TrustServerCertificate=True;Trusted_Connection=True;"
         //,b => b.MigrationsAssembly("DataAccess")
     )
 );
@@ -26,6 +26,17 @@ builder.Services.AddScoped<IFilmService, FilmManager>();
 builder.Services.AddScoped<IFilmListingsDal, FilmListingsDal>();
 builder.Services.AddScoped<IDirectorService, DirectorManager>();
 builder.Services.AddScoped<IFilmDirectorsDal, FilmDirectorsDal>();
+
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAngularApp",
+        policy =>
+        {
+            policy.WithOrigins("http://localhost:4200")
+                  .AllowAnyHeader()
+                  .AllowAnyMethod();
+        });
+});
 
 var app = builder.Build();
 
@@ -37,6 +48,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors("AllowAngularApp");
 
 app.UseAuthorization();
 
