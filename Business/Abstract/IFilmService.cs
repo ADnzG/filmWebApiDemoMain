@@ -13,7 +13,7 @@ namespace Business.Abstract
     
         Task<IEnumerable<FilmListingDTO>> GetAllFilmsAsync();
         Task<IEnumerable<FilmListingDTO>> GetFilmByIdAsync(long id);
-        List<FilmListingDTO> GetFilmsByGenreAsync(string Genre);
+        Task<List<FilmListingDTO>> GetFilmsByGenreAsync(string Genre);
         Task<bool> UpdateFilm(FilmListingDTO filmListing);
         Task<bool> PostFilm(FilmListingPostDTO filmListing);
         Task<bool> DeleteFilm(long id);

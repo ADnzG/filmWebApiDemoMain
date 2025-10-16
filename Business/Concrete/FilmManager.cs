@@ -44,10 +44,11 @@ namespace Business.Concrete
             return filmListingDTO;
         }
 
-        public List<FilmListingDTO> GetFilmsByGenreAsync(string Genre)
+        public async Task<List<FilmListingDTO>> GetFilmsByGenreAsync(string Genre)
         {
-            var result = _filmRepo.GetAllAsync();
-            var filmListings = result.Result.ToList();
+            var result = await _filmRepo.GetAllAsync();
+            var filmListings = result.ToList();
+            //var filmListings = result.Result.ToList();
             var topFilmListings = filmListings
                 .Where(f => f.Genre == Genre && f.Rating > 8)
                 .OrderByDescending(f => f.Rating)

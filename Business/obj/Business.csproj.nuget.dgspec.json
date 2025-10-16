@@ -1,36 +1,42 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Business\\Business.csproj": {}
+    "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Business\\Business.csproj": {}
   },
   "projects": {
-    "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Business\\Business.csproj": {
+    "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Business\\Business.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Business\\Business.csproj",
+        "projectUniqueName": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Business\\Business.csproj",
         "projectName": "Business",
-        "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Business\\Business.csproj",
-        "packagesPath": "C:\\Users\\adeni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Business\\obj\\",
+        "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Business\\Business.csproj",
+        "packagesPath": "C:\\Users\\ahmet.gedik\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Business\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\adeni\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\ahmet.gedik\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj": {
-                "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj"
+              "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj": {
+                "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj"
               },
-              "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
-                "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj"
+              "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
+                "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj"
               }
             }
           }
@@ -39,7 +45,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -60,34 +72,40 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj": {
+    "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj",
+        "projectUniqueName": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj",
         "projectName": "DataAccess",
-        "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj",
-        "packagesPath": "C:\\Users\\adeni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\DataAccess\\obj\\",
+        "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\DataAccess.csproj",
+        "packagesPath": "C:\\Users\\ahmet.gedik\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\DataAccess\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\adeni\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\ahmet.gedik\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
-                "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj"
+              "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
+                "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj"
               }
             }
           }
@@ -96,7 +114,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -131,26 +155,32 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
+    "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj",
+        "projectUniqueName": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj",
         "projectName": "Entities",
-        "projectPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\Entities.csproj",
-        "packagesPath": "C:\\Users\\adeni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adeni\\Source\\Repos\\filmWebApiDemoMain\\Entities\\obj\\",
+        "projectPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\Entities.csproj",
+        "packagesPath": "C:\\Users\\ahmet.gedik\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ahmet.gedik\\source\\repos\\filmWebApiDemoMain\\Entities\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\adeni\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\ahmet.gedik\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -163,7 +193,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -184,7 +220,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

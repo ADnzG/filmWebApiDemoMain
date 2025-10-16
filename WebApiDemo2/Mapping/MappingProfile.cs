@@ -4,7 +4,7 @@ using Entities;
 using Entities.DTOs;
 using Profile = AutoMapper.Profile;
 
-namespace WebApiDemo2.Mapping
+namespace WebApi.Mapping
 {
     public class MappingProfile : Profile
     {

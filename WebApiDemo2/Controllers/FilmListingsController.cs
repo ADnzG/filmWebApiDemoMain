@@ -49,7 +49,7 @@ namespace WebApi.Controllers
         [HttpGet("{Genre}")]
         public async Task<ActionResult<FilmListingDTO>> GetFilmListingByGenre(string Genre)
         {
-            var filmListing = await _filmService.GetFilmsByGenreAsync(Genre);
+            var filmListing =  await _filmService.GetFilmsByGenreAsync(Genre);
             if (filmListing == null)
             {
                 return NotFound();

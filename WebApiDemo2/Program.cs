@@ -3,9 +3,9 @@ using DataAccess.Concrete.EntityFramework.Contexts;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using DataAccess.Abstract;
-using WebApiDemo2.Mapping;
 using DataAccess.Concrete.EntityFramework;
 using Business.Concrete;
+using WebApi.Mapping;
 
 var builder = WebApplication.CreateBuilder(args);
 
